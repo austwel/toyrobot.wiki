@@ -12,10 +12,10 @@ The back end I want to use to really nail the bread and butter and since I have 
 
 I wanted to use the CI/CD pipelines that would be deployed to not only deploy my finished product to Azure but also to run sanity checks and ensure code quality while I was developing the core. Because of this I added some [tests](https://github.com/austwel/toyrobot/tree/main/tests) to be run from the [testing and linting](https://github.com/austwel/toyrobot/blob/main/.github/workflows/pylint-pytest.yml) action.
 
-[Running the backend]()
+[Running the backend](https://github.com/austwel/toyrobot/wiki/Running-the-backend)
 
 ### Front End
 
 The front end solution I wanted to develop with [Svelte](https://svelte.dev/) because it had caught my eye a while back but I never had the drive or the right project to really dive into it. The frontend is hosted [here](https://toyrobot.austwel.xyz) (as of writing this wiki) and consists of a home page and a how-to-play page. Learn how to interact with the frontend on the [how-to-play](https://toyrobot.austwel.xyz/how-to) page.
 
-[Running the frontend]()
+[Running the frontend](https://github.com/austwel/toyrobot/wiki/Running-the-frontend)
